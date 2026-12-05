@@ -2,4 +2,4 @@
 
 open-legend is a game server
 
-uses Gamekit
+open-legend uses Gamekit
