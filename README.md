@@ -2,4 +2,4 @@
 
 open-legend is a game server
 
-uses gameroom engine
+uses Gamekit
